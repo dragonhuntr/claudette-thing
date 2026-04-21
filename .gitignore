@@ -1,0 +1,7 @@
+/target
+/output
+/.cache
+/.sysroot
+/device-clawd.bin
+*.log
+.DS_Store

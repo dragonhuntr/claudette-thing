@@ -1,0 +1,831 @@
+{
+	"Version": 3,
+	"Parameters": [
+		{
+			"Id": "Parambust",
+			"GroupId": "",
+			"Name": "bust"
+		},
+		{
+			"Id": "ParamAngleX",
+			"GroupId": "",
+			"Name": "각도 X"
+		},
+		{
+			"Id": "ParamAngleY",
+			"GroupId": "",
+			"Name": "각도 Y"
+		},
+		{
+			"Id": "ParamAngleZ",
+			"GroupId": "",
+			"Name": "각도 Z"
+		},
+		{
+			"Id": "Param26",
+			"GroupId": "",
+			"Name": "얼굴뿌우"
+		},
+		{
+			"Id": "ParamHAT",
+			"GroupId": "",
+			"Name": "모자뾰족"
+		},
+		{
+			"Id": "ParamHAT2",
+			"GroupId": "",
+			"Name": "모자뾰족2"
+		},
+		{
+			"Id": "ParamHAT3",
+			"GroupId": "",
+			"Name": "모자뾰족3"
+		},
+		{
+			"Id": "Param4",
+			"GroupId": "",
+			"Name": "모자"
+		},
+		{
+			"Id": "Param6",
+			"GroupId": "",
+			"Name": "모자2"
+		},
+		{
+			"Id": "Paramrose",
+			"GroupId": "",
+			"Name": "장미1"
+		},
+		{
+			"Id": "Paramrose2",
+			"GroupId": "",
+			"Name": "장미2"
+		},
+		{
+			"Id": "Paramrose3",
+			"GroupId": "",
+			"Name": "장미3"
+		},
+		{
+			"Id": "Param5",
+			"GroupId": "",
+			"Name": "모자악세1"
+		},
+		{
+			"Id": "Param7",
+			"GroupId": "",
+			"Name": "모자악세2"
+		},
+		{
+			"Id": "Param8",
+			"GroupId": "",
+			"Name": "모자악세3"
+		},
+		{
+			"Id": "Param9",
+			"GroupId": "",
+			"Name": "모자악세4_1"
+		},
+		{
+			"Id": "Paramneck1",
+			"GroupId": "",
+			"Name": "목천LR"
+		},
+		{
+			"Id": "Paramneck2",
+			"GroupId": "",
+			"Name": "목천LR_1"
+		},
+		{
+			"Id": "Paramneck3",
+			"GroupId": "",
+			"Name": "목천UB"
+		},
+		{
+			"Id": "Paramneck4",
+			"GroupId": "",
+			"Name": "목천UB_1"
+		},
+		{
+			"Id": "Paramneck2L",
+			"GroupId": "",
+			"Name": "목천L"
+		},
+		{
+			"Id": "Paramneck2L2",
+			"GroupId": "",
+			"Name": "목천L1"
+		},
+		{
+			"Id": "Paramneck2L3",
+			"GroupId": "",
+			"Name": "목천R"
+		},
+		{
+			"Id": "Paramneck2L4",
+			"GroupId": "",
+			"Name": "목천R2"
+		},
+		{
+			"Id": "Paramneck2L5",
+			"GroupId": "",
+			"Name": "목천C"
+		},
+		{
+			"Id": "Paramneck2L6",
+			"GroupId": "",
+			"Name": "목천C1"
+		},
+		{
+			"Id": "Paramneckacc01",
+			"GroupId": "",
+			"Name": "목진주01"
+		},
+		{
+			"Id": "Paramneckacc05",
+			"GroupId": "",
+			"Name": "목진주01_1"
+		},
+		{
+			"Id": "Paramneckacc02",
+			"GroupId": "",
+			"Name": "목진주02"
+		},
+		{
+			"Id": "Paramneckacc03",
+			"GroupId": "",
+			"Name": "목진주02_1"
+		},
+		{
+			"Id": "Paramneckacc04",
+			"GroupId": "",
+			"Name": "목진주03"
+		},
+		{
+			"Id": "Paramshy",
+			"GroupId": "",
+			"Name": "수줍음"
+		},
+		{
+			"Id": "Param22",
+			"GroupId": "",
+			"Name": "수줍음알파"
+		},
+		{
+			"Id": "Paramshy2",
+			"GroupId": "",
+			"Name": "수줍음2"
+		},
+		{
+			"Id": "ParamEyeLOpen",
+			"GroupId": "",
+			"Name": "왼쪽 눈 깜빡임"
+		},
+		{
+			"Id": "ParamEyeLSmile",
+			"GroupId": "",
+			"Name": "왼쪽 눈 미소"
+		},
+		{
+			"Id": "ParamEyeROpen",
+			"GroupId": "",
+			"Name": "오른쪽 눈 깜빡임"
+		},
+		{
+			"Id": "ParamEyeRSmile",
+			"GroupId": "",
+			"Name": "오른쪽 눈 미소"
+		},
+		{
+			"Id": "Paramsurpriseeye",
+			"GroupId": "",
+			"Name": "놀란눈"
+		},
+		{
+			"Id": "Param12",
+			"GroupId": "",
+			"Name": "놀란눈알"
+		},
+		{
+			"Id": "Param29",
+			"GroupId": "",
+			"Name": "화난눈"
+		},
+		{
+			"Id": "Parameyeheart",
+			"GroupId": "",
+			"Name": "눈하트"
+		},
+		{
+			"Id": "Param30",
+			"GroupId": "",
+			"Name": "눈물"
+		},
+		{
+			"Id": "Parameyebbong1",
+			"GroupId": "",
+			"Name": "눈뽀잉1"
+		},
+		{
+			"Id": "Parameyebbong2",
+			"GroupId": "",
+			"Name": "눈뽀잉2"
+		},
+		{
+			"Id": "Parameyebbong3",
+			"GroupId": "",
+			"Name": "눈뽀잉3"
+		},
+		{
+			"Id": "Parameyebbong4",
+			"GroupId": "",
+			"Name": "눈뽀잉4"
+		},
+		{
+			"Id": "ParamEyeBallX",
+			"GroupId": "",
+			"Name": "눈 X"
+		},
+		{
+			"Id": "ParamEyeBallY",
+			"GroupId": "",
+			"Name": "눈 Y"
+		},
+		{
+			"Id": "ParamBrowLY",
+			"GroupId": "",
+			"Name": "왼쪽 눈썹 위아래로"
+		},
+		{
+			"Id": "ParamBrowRY",
+			"GroupId": "",
+			"Name": "오른쪽 눈썹 위아래로"
+		},
+		{
+			"Id": "ParamBrowLForm",
+			"GroupId": "",
+			"Name": "왼쪽 눈썹 변형"
+		},
+		{
+			"Id": "ParamBrowRForm",
+			"GroupId": "",
+			"Name": "오른쪽 눈썹 변형"
+		},
+		{
+			"Id": "ParamMouthForm",
+			"GroupId": "",
+			"Name": "입 변형"
+		},
+		{
+			"Id": "Param32",
+			"GroupId": "",
+			"Name": "입변형_슬픈개그"
+		},
+		{
+			"Id": "Param31",
+			"GroupId": "",
+			"Name": "치아딱딱"
+		},
+		{
+			"Id": "Param28",
+			"GroupId": "",
+			"Name": "입변형불만가득"
+		},
+		{
+			"Id": "ParamMouthOpenY",
+			"GroupId": "",
+			"Name": "입 여닫기"
+		},
+		{
+			"Id": "Param27",
+			"GroupId": "",
+			"Name": "입크기"
+		},
+		{
+			"Id": "ParamCheek",
+			"GroupId": "",
+			"Name": "수줍음"
+		},
+		{
+			"Id": "ParamBodyAngleX",
+			"GroupId": "",
+			"Name": "몸의 회전 X"
+		},
+		{
+			"Id": "ParamBodyAngleY",
+			"GroupId": "",
+			"Name": "몸의 회전　Y"
+		},
+		{
+			"Id": "ParamBodyAngleZ",
+			"GroupId": "",
+			"Name": "몸의 회전 Z"
+		},
+		{
+			"Id": "Paramcle",
+			"GroupId": "",
+			"Name": "어깨"
+		},
+		{
+			"Id": "Param10",
+			"GroupId": "",
+			"Name": "가슴"
+		},
+		{
+			"Id": "Param11",
+			"GroupId": "",
+			"Name": "가슴2"
+		},
+		{
+			"Id": "Param13",
+			"GroupId": "",
+			"Name": "가슴좌우"
+		},
+		{
+			"Id": "Parambustwear",
+			"GroupId": "",
+			"Name": "가슴웨어"
+		},
+		{
+			"Id": "Parambustwear2",
+			"GroupId": "",
+			"Name": "가슴웨어2"
+		},
+		{
+			"Id": "Param",
+			"GroupId": "",
+			"Name": "hip"
+		},
+		{
+			"Id": "Paramleg_R",
+			"GroupId": "",
+			"Name": "leg_R"
+		},
+		{
+			"Id": "ParamBreath",
+			"GroupId": "",
+			"Name": "호흡"
+		},
+		{
+			"Id": "Paramleg_L_bibe",
+			"GroupId": "",
+			"Name": "leg_L_bibe"
+		},
+		{
+			"Id": "Paramleg_R_bibe",
+			"GroupId": "",
+			"Name": "leg_R_bibe"
+		},
+		{
+			"Id": "Paramskirt01",
+			"GroupId": "",
+			"Name": "skirt01_RL"
+		},
+		{
+			"Id": "Paramskirt02",
+			"GroupId": "",
+			"Name": "skirt01_RL_1"
+		},
+		{
+			"Id": "Paramskirt01_UB",
+			"GroupId": "",
+			"Name": "skirt01_UB"
+		},
+		{
+			"Id": "Paramskirt01_UB2",
+			"GroupId": "",
+			"Name": "skirt01_UB_1"
+		},
+		{
+			"Id": "Paramskirt02_RL",
+			"GroupId": "",
+			"Name": "skirt02_RL"
+		},
+		{
+			"Id": "Paramskirt02_RL2",
+			"GroupId": "",
+			"Name": "skirt02_RL_1"
+		},
+		{
+			"Id": "Param14",
+			"GroupId": "",
+			"Name": "skirt03"
+		},
+		{
+			"Id": "Param15",
+			"GroupId": "",
+			"Name": "skirt03_1"
+		},
+		{
+			"Id": "Param2",
+			"GroupId": "",
+			"Name": "arms_L"
+		},
+		{
+			"Id": "Paramarms_L_wear",
+			"GroupId": "",
+			"Name": "arms_L_wear"
+		},
+		{
+			"Id": "Paramarms_L_wear2",
+			"GroupId": "",
+			"Name": "arms_L_wear1"
+		},
+		{
+			"Id": "Paramfore_L",
+			"GroupId": "",
+			"Name": "fore_L"
+		},
+		{
+			"Id": "Paramfore_L_wear1",
+			"GroupId": "",
+			"Name": "fore_L_wear"
+		},
+		{
+			"Id": "Paramfore_L_wear2",
+			"GroupId": "",
+			"Name": "fore_L_wear1"
+		},
+		{
+			"Id": "Paramhand_L",
+			"GroupId": "",
+			"Name": "hand_L"
+		},
+		{
+			"Id": "Paramarms_Ldepth",
+			"GroupId": "",
+			"Name": "arms_L_depth"
+		},
+		{
+			"Id": "Paramarms_Ldepth2",
+			"GroupId": "",
+			"Name": "arms_L_depth_finger"
+		},
+		{
+			"Id": "ParamfingerL01",
+			"GroupId": "",
+			"Name": "fingerL01"
+		},
+		{
+			"Id": "ParamfingerL02",
+			"GroupId": "",
+			"Name": "fingerL02"
+		},
+		{
+			"Id": "ParamfingerL03",
+			"GroupId": "",
+			"Name": "fingerL03"
+		},
+		{
+			"Id": "ParamfingerL04",
+			"GroupId": "",
+			"Name": "fingerL04"
+		},
+		{
+			"Id": "ParamfingerL05",
+			"GroupId": "",
+			"Name": "fingerL05"
+		},
+		{
+			"Id": "Param3",
+			"GroupId": "",
+			"Name": "arms_R"
+		},
+		{
+			"Id": "Paramarms_R_wear",
+			"GroupId": "",
+			"Name": "arms_R_wear"
+		},
+		{
+			"Id": "Paramarms_R_wear2",
+			"GroupId": "",
+			"Name": "arms_R_wear1"
+		},
+		{
+			"Id": "Paramfore_L2",
+			"GroupId": "",
+			"Name": "fore_R"
+		},
+		{
+			"Id": "Paramfore_R_wear",
+			"GroupId": "",
+			"Name": "fore_R_wear"
+		},
+		{
+			"Id": "Paramfore_R_wear2",
+			"GroupId": "",
+			"Name": "fore_R_wear1"
+		},
+		{
+			"Id": "Paramhand_R",
+			"GroupId": "",
+			"Name": "hand_R"
+		},
+		{
+			"Id": "ParamfingerL06",
+			"GroupId": "",
+			"Name": "fingerR01"
+		},
+		{
+			"Id": "ParamfingerL07",
+			"GroupId": "",
+			"Name": "fingerR02"
+		},
+		{
+			"Id": "ParamfingerL08",
+			"GroupId": "",
+			"Name": "fingerR03"
+		},
+		{
+			"Id": "ParamfingerL09",
+			"GroupId": "",
+			"Name": "fingerR04"
+		},
+		{
+			"Id": "ParamfingerL10",
+			"GroupId": "",
+			"Name": "fingerR05"
+		},
+		{
+			"Id": "Paramhand_R_change",
+			"GroupId": "",
+			"Name": "hand_R_change"
+		},
+		{
+			"Id": "Paramarms_L_depth",
+			"GroupId": "",
+			"Name": "arms_R_depth"
+		},
+		{
+			"Id": "Param34",
+			"GroupId": "",
+			"Name": "hand_R_finger_move"
+		},
+		{
+			"Id": "Param23",
+			"GroupId": "",
+			"Name": "tarotcard"
+		},
+		{
+			"Id": "Param24",
+			"GroupId": "",
+			"Name": "tarotcard_alpha"
+		},
+		{
+			"Id": "Param25",
+			"GroupId": "",
+			"Name": "tarotcard_flip"
+		},
+		{
+			"Id": "Param33",
+			"GroupId": "",
+			"Name": "lovelight"
+		},
+		{
+			"Id": "Paramarms_L_UB",
+			"GroupId": "",
+			"Name": "arms_L_UB"
+		},
+		{
+			"Id": "Paramfronthair_01",
+			"GroupId": "",
+			"Name": "fronthair_01"
+		},
+		{
+			"Id": "Paramfronthair_02",
+			"GroupId": "",
+			"Name": "fronthair_01_1"
+		},
+		{
+			"Id": "Paramfronthair_03",
+			"GroupId": "",
+			"Name": "fronthair_02"
+		},
+		{
+			"Id": "Paramfronthair_04",
+			"GroupId": "",
+			"Name": "fronthair_02_1"
+		},
+		{
+			"Id": "Paramfronthair_05",
+			"GroupId": "",
+			"Name": "fronthair_03"
+		},
+		{
+			"Id": "Paramfronthair_06",
+			"GroupId": "",
+			"Name": "fronthair_03_1"
+		},
+		{
+			"Id": "Paramfronthair_07",
+			"GroupId": "",
+			"Name": "fronthair_04"
+		},
+		{
+			"Id": "Paramfronthair_08",
+			"GroupId": "",
+			"Name": "fronthair_04_1"
+		},
+		{
+			"Id": "Paramfronthair_09",
+			"GroupId": "",
+			"Name": "fronthair_05"
+		},
+		{
+			"Id": "Paramfronthair_10",
+			"GroupId": "",
+			"Name": "fronthair_05_1"
+		},
+		{
+			"Id": "Paramfronthair_11",
+			"GroupId": "",
+			"Name": "fronthair_06"
+		},
+		{
+			"Id": "Paramfronthair_12",
+			"GroupId": "",
+			"Name": "fronthair_06_1"
+		},
+		{
+			"Id": "Parambackhair_R01",
+			"GroupId": "",
+			"Name": "backhair_R01"
+		},
+		{
+			"Id": "Parambackhair_R02",
+			"GroupId": "",
+			"Name": "backhair_R01_1"
+		},
+		{
+			"Id": "Parambackhair_R04",
+			"GroupId": "",
+			"Name": "backhair_R02"
+		},
+		{
+			"Id": "Parambackhair_R03",
+			"GroupId": "",
+			"Name": "backhair_R02_1"
+		},
+		{
+			"Id": "Parambackhair_R05",
+			"GroupId": "",
+			"Name": "backhair_R03"
+		},
+		{
+			"Id": "Parambackhair_R06",
+			"GroupId": "",
+			"Name": "backhair_R03_1"
+		},
+		{
+			"Id": "Param16",
+			"GroupId": "",
+			"Name": "backhair_L01"
+		},
+		{
+			"Id": "Param19",
+			"GroupId": "",
+			"Name": "backhair_L01_1"
+		},
+		{
+			"Id": "Param17",
+			"GroupId": "",
+			"Name": "backhair_L02"
+		},
+		{
+			"Id": "Param20",
+			"GroupId": "",
+			"Name": "backhair_L02_1"
+		},
+		{
+			"Id": "Param18",
+			"GroupId": "",
+			"Name": "backhair_L03"
+		},
+		{
+			"Id": "Param21",
+			"GroupId": "",
+			"Name": "backhair_L03_1"
+		}
+	],
+	"ParameterGroups": [],
+	"Parts": [
+		{
+			"Id": "Part8",
+			"Name": "Canon.psd(레이어를 찾을 수 없음)"
+		},
+		{
+			"Id": "hat_front",
+			"Name": "hat_front"
+		},
+		{
+			"Id": "hair_front",
+			"Name": "hair_front"
+		},
+		{
+			"Id": "face",
+			"Name": "face"
+		},
+		{
+			"Id": "neck",
+			"Name": "neck"
+		},
+		{
+			"Id": "hair_back",
+			"Name": "hair_back"
+		},
+		{
+			"Id": "hat_back",
+			"Name": "hat_back"
+		},
+		{
+			"Id": "Part",
+			"Name": "upper body"
+		},
+		{
+			"Id": "arm_left",
+			"Name": "arm_left"
+		},
+		{
+			"Id": "Skirt_front",
+			"Name": "Skirt_front"
+		},
+		{
+			"Id": "Part2",
+			"Name": "lower body"
+		},
+		{
+			"Id": "skirt_back",
+			"Name": "skirt_back"
+		},
+		{
+			"Id": "arm_right",
+			"Name": "arm_right"
+		},
+		{
+			"Id": "Part3",
+			"Name": "검지 마주대는손"
+		},
+		{
+			"Id": "PartSketch0",
+			"Name": "[ 밑그림 ]"
+		},
+		{
+			"Id": "eye_left",
+			"Name": "eye_left"
+		},
+		{
+			"Id": "eye_right",
+			"Name": "eye_right"
+		},
+		{
+			"Id": "mouth",
+			"Name": "mouth"
+		},
+		{
+			"Id": "finger_left",
+			"Name": "finger_left"
+		},
+		{
+			"Id": "Part5",
+			"Name": "Flustered hand"
+		},
+		{
+			"Id": "finger_right",
+			"Name": "finger_right"
+		},
+		{
+			"Id": "ArtMesh28_Skinning",
+			"Name": "손가락2-2(스키닝)"
+		},
+		{
+			"Id": "ArtMesh27_Skinning",
+			"Name": "손가락2-2 복사(스키닝)"
+		},
+		{
+			"Id": "finger_left2_Skinning",
+			"Name": "finger_left2(스키닝)"
+		},
+		{
+			"Id": "finger_left3_Skinning",
+			"Name": "finger_left3(스키닝)"
+		},
+		{
+			"Id": "finger_left4_Skinning",
+			"Name": "finger_left4(스키닝)"
+		},
+		{
+			"Id": "finger_left6_Skinning",
+			"Name": "finger_left6(스키닝)"
+		},
+		{
+			"Id": "finger1_Skinning",
+			"Name": "finger1(스키닝)"
+		}
+	],
+	"CombinedParameters": [
+		[
+			"ParamAngleX",
+			"ParamAngleY"
+		]
+	]
+}

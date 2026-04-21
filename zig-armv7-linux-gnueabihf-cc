@@ -1,0 +1,2 @@
+#!/bin/sh
+exec /opt/homebrew/bin/zig cc -target arm-linux-gnueabihf.2.30 -mcpu=cortex_a7 "$@"
